@@ -1,0 +1,226 @@
+{
+ "smoke_test": false,
+ "verdict": "GO",
+ "primary": {
+  "label": "Primary analysis",
+  "mae": 6.264578551577732,
+  "mae_lo": 5.479895628642493,
+  "mae_hi": 7.153609566969232,
+  "bias": 3.189514305547604,
+  "rmse": 8.666543558946376,
+  "pearson_r": 0.9430532690865832,
+  "within_10pts": 0.81875,
+  "n_specimens": 2240,
+  "n_organs": 19,
+  "auroc_20": 0.9789659305572376,
+  "auroc_20_lo": 0.9600103292377414,
+  "auroc_20_hi": 0.9903688849956027,
+  "auroc_30": 0.9781673782019086,
+  "auroc_30_lo": 0.9595542885084274,
+  "auroc_30_hi": 0.989237329745258
+ },
+ "organ_prior": {
+  "label": "Organ-only prior (no image)",
+  "mae": 19.348901375568826,
+  "mae_lo": 16.912134650463265,
+  "mae_hi": 21.59802088452809,
+  "bias": 2.8138855025694136,
+  "rmse": 24.143549131510852,
+  "pearson_r": 0.30488788007179657,
+  "within_10pts": 0.325,
+  "n_specimens": 2240,
+  "n_organs": 19,
+  "auroc_20": 0.6051929839652571,
+  "auroc_20_lo": 0.5120186631296273,
+  "auroc_20_hi": 0.6826500448984781,
+  "auroc_30": 0.622565433338914,
+  "auroc_30_lo": 0.5289647550028235,
+  "auroc_30_hi": 0.6959582075321238
+ },
+ "vs_prior": {
+  "delta_mae": -13.084322823991094,
+  "lo": -15.193299501423882,
+  "hi": -10.989997800815852,
+  "p_boot": 0.0005
+ },
+ "coverage": [
+  0.8758928571428571,
+  0.8300902777777778,
+  0.9184320175438596
+ ],
+ "interval_half_width_points": 11.650937844549949,
+ "triage": {
+  "0.2": {
+   "threshold": 0.2,
+   "automatic": [
+    0.703125,
+    0.6267446172248804,
+    0.7818262987012987
+   ],
+   "auto_adequate": 0.6892857142857143,
+   "auto_inadequate": 0.013839285714285714,
+   "review": 0.296875,
+   "error_all_point_call": [
+    0.09017857142857143,
+    0.0696342418546366,
+    0.11027252435064933
+   ],
+   "false_adequate_point_call": 0.09017857142857143,
+   "false_adequate_automatic": 0.008928571428571428,
+   "error_among_automatic": [
+    0.012698412698412698,
+    0.004390512150664494,
+    0.023177112594290505
+   ]
+  },
+  "0.3": {
+   "threshold": 0.3,
+   "automatic": [
+    0.6388392857142857,
+    0.5666666666666667,
+    0.7138405257936508
+   ],
+   "auto_adequate": 0.5258928571428572,
+   "auto_inadequate": 0.11294642857142857,
+   "review": 0.3611607142857143,
+   "error_all_point_call": [
+    0.08348214285714285,
+    0.06973205741626794,
+    0.09821428571428571
+   ],
+   "false_adequate_point_call": 0.07946428571428571,
+   "false_adequate_automatic": 0.00625,
+   "error_among_automatic": [
+    0.009783368273934312,
+    0.0021563369288959155,
+    0.021229977528002555
+   ]
+  }
+ },
+ "negative_control": {
+  "label": "Negative control (labels shuffled in training)",
+  "mae": 19.94079611552943,
+  "mae_lo": 18.902146539100396,
+  "mae_hi": 20.976664984459966,
+  "bias": 0.7374262559488137,
+  "rmse": 23.439937238297603,
+  "pearson_r": 0.011934080277700208,
+  "within_10pts": 0.26785714285714285,
+  "n_specimens": 2240,
+  "n_organs": 19,
+  "auroc_20": 0.5109963679332307,
+  "auroc_20_lo": 0.48521115176631247,
+  "auroc_20_hi": 0.5405145289732481,
+  "auroc_30": 0.5143135428874379,
+  "auroc_30_lo": 0.4891489582210125,
+  "auroc_30_hi": 0.5438076669907691
+ },
+ "unseen_organ": {
+  "label": "Organ never seen in training",
+  "mae": 13.244986533003065,
+  "mae_lo": 10.90904153989831,
+  "mae_hi": 15.914279970670789,
+  "bias": 5.665173087641042,
+  "rmse": 16.87245127156533,
+  "pearson_r": 0.7204350452890625,
+  "within_10pts": 0.4548245614035088,
+  "n_specimens": 2280,
+  "n_organs": 19,
+  "auroc_20": 0.8552680077811149,
+  "auroc_20_lo": 0.7819318982537448,
+  "auroc_20_hi": 0.9272177801887143,
+  "auroc_30": 0.856227137163592,
+  "auroc_30_lo": 0.7893662366285096,
+  "auroc_30_hi": 0.9239961676480254
+ },
+ "inflammatory": {
+  "mae": 4.025361020712301,
+  "mae_lo": 3.422180104284483,
+  "mae_hi": 4.62797498657155,
+  "spearman": 0.9093565644133859
+ },
+ "patch_level": {
+  "neoplastic": {
+   "r": 0.9145147388767833,
+   "mae": 3.4117298357970443
+  },
+  "total": {
+   "r": 0.9479345130292346,
+   "mae": 4.258196758931233
+  },
+  "inflammatory": {
+   "r": 0.9358004008947028,
+   "mae": 2.2574449336282845
+  }
+ },
+ "ridge_penalties": {
+  "Phikon-v2": [
+   0.1,
+   0.1,
+   0.1
+  ],
+  "DINOv2 ViT-B/14 (natural images)": [
+   0.1,
+   0.1,
+   0.1
+  ]
+ },
+ "config": {
+  "seed": 20261115,
+  "spec_patches": 40,
+  "n_spec_per_tissue": 40,
+  "alpha": 0.1,
+  "thresholds": [
+   0.2,
+   0.3
+  ],
+  "n_boot": 2000,
+  "rotations": [
+   [
+    1,
+    2,
+    3
+   ],
+   [
+    2,
+    3,
+    1
+   ],
+   [
+    3,
+    1,
+    2
+   ]
+  ],
+  "stain_jitter": 0.2
+ },
+ "data": {
+  "source": "https://warwick.ac.uk/fac/cross_fac/tia/data/pannuke/fold_{k}.zip",
+  "n_patches": 7901,
+  "n_organs": 19,
+  "nuclei": {
+   "neoplastic": 77403,
+   "inflammatory": 32276,
+   "connective": 50585,
+   "dead": 2908,
+   "epithelial": 26572
+  }
+ },
+ "encoders": {
+  "phikon_v2": "Phikon-v2",
+  "dinov2_b": "DINOv2 ViT-B/14 (natural images)"
+ },
+ "versions": {
+  "python": "3.13.16",
+  "torch": "2.14.1+cu130",
+  "transformers": "5.22.1",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "scipy": "1.16.3",
+  "scikit-learn": "1.6.1",
+  "matplotlib": "3.10.0",
+  "pillow": "11.3.0",
+  "device": "NVIDIA A100-SXM4-80GB"
+ },
+ "runtime_min": 6.8
+}
