@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+tcf_data_*/
+tcf_cache_*/
+tcf_outputs_*/
+*.zip
